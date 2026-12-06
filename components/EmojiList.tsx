@@ -3,7 +3,7 @@ import { useState } from "react";
 import { FlatList, Platform, Pressable, StyleSheet } from "react-native";
 
 type Props = {
-  onSelect: (emoji: string) => void;
+  onSelect: (image: string) => void;
   onCloseModal: () => void;
 };
 
