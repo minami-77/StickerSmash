@@ -74,7 +74,7 @@ export default function Index() {
 
   return (
     <View style={styles.container}>
-      <View ref={imageRef} collapsable={false} style={styles.imageContainer}>
+      <View ref={imageRef} collapsable={false} style={{}}>
         <ImageViewer imgSource={selectedImage || PlaceholderImage} />
         {pickedEmoji && (
           <EmojiSticker imageSize={40} stickerSource={pickedEmoji} />
