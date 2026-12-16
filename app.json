@@ -8,11 +8,11 @@
     "scheme": "stickersmash",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
-    "splash": {
-      "image": "./assets/images/images/splash-icon.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#25292e"
-    },
+    // "splash": {
+    //   "image": "./assets/images/splash-icon.png",
+    //   "resizeMode": "contain",
+    //   "backgroundColor": "#25292e"
+    // },
     "ios": {
       "supportsTablet": true
     },
@@ -38,9 +38,9 @@
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 200,
           "resizeMode": "contain",
-          "backgroundColor": "#ffffff",
+          "backgroundColor": "#25292e",
           "dark": {
-            "backgroundColor": "#000000"
+            "backgroundColor": "#25292e"
           }
         }
       ]
